@@ -1,1 +1,0 @@
-BIN is the primary container format of Silent Hill 4.
